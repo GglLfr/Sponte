@@ -1,0 +1,13 @@
+bin/
+obj/
+
+.idea/
+*.iml
+*.sln.iml
+*.DotSettings.user
+.vs/
+*.user
+*.suo
+_ReSharper.Caches/
+
+/packages/
